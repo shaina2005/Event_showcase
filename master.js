@@ -1,7 +1,7 @@
 var video= document.getElementById('bgvideo');
 video.playbackRate=0.7;
 
-const event = new Date("2025-10-02T00:00:00").getTime();
+const event = new Date("2025-12-31T00:00:00").getTime();
       let countdown = setInterval(function () {
         let now = new Date().getTime();
         let difference = event - now;
